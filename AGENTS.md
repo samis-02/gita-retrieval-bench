@@ -6,8 +6,7 @@ app. The README is the whole story; read it first.
 ## What must never enter this repo
 
 - **Anything from the private app** beyond what is here: its prompts (the HyDE draft, the
-  verse-recall prompt), its server, accounts, pricing or plans, its phone app, its docs and its
-  git history. Results from it appear as scores and one-sentence descriptions only.
+  verse-recall prompt), its server and accounts, its phone app, its docs and its git history. Results from it appear as scores and one-sentence descriptions only.
 - **Any Gītā text but Besant's 1922 translation.** Another, copyrighted text existed in the
   private app; it must not appear here in any form, not even a verse.
 - **A secret, or a path under a home folder.** Paths go through environment variables with
