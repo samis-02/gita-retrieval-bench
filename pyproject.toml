@@ -1,0 +1,43 @@
+# Dependencies are pinned exactly, not with >=, and uv.lock adds each file's hash: a `>=` range
+# lets a fresh resolve pull a package uploaded seconds ago, which is how a hijacked release
+# lands. To upgrade: move exclude-newer below to about 7 days before today, bump the pin, run
+# `uv lock`, and read the lock diff before committing it.
+[project]
+name = "gita-retrieval-bench"
+version = "0.1.0"
+description = "A labelled retrieval benchmark over Besant's 1922 Bhagavad Gita, and the local model-serving measurements behind it"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "httpx==0.28.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.1.1",
+    "ruff==0.16.8",
+]
+
+[tool.uv]
+# Cooldown: uv ignores any file uploaded to PyPI after this moment, so a release published
+# yesterday, in the window when malicious uploads get caught, can't enter the lock.
+exclude-newer = "2026-11-29T00:00:00Z"
+# A set of scripts and one small package, not something to install.
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# E/F/W: errors and pyflakes. I: import order. UP: modern syntax. B: likely bugs.
+# S: security (bandit). RUF: ruff's own checks.
+select = ["E", "F", "W", "I", "UP", "B", "S", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]  # pytest checks with assert
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers"

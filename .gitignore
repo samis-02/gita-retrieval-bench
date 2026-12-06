@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Tool caches
+.ruff_cache/
+.pytest_cache/
+
+# Harness output (scripts/retrieval-eval.sh)
+/results/
+
+# IDE
+.idea/
+.vscode/
+
+# Claude Code personal settings
+.claude/settings.local.json
