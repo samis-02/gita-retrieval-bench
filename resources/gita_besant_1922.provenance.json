@@ -1,0 +1,1201 @@
+{
+  "tradition": "Hindu",
+  "title": "The Bhagavad-Gita, or The Lord's Song",
+  "translator": "Annie Besant",
+  "edition": "Fourth edition, October 1922, G. A. Natesan & Co., Madras",
+  "year": 1922,
+  "languages": {
+    "sanskrit": "sa (Devanagari)",
+    "translation": "en"
+  },
+  "licence": "Public domain in India, the US and the EU",
+  "licence_reasoning": "Translator died 1933; published 1922. India protects a work until 60 years after its author's death (to 1993), the EU until 70 (to 2003); the US protects nothing published before 1931. The verse text only, without Besant's footnotes, which others helped with. Her preface thanks Bhagavan Das (died 1958) for help with the third and fourth editions; were he held a co-author, the EU would protect the translation until the end of 2028.",
+  "source_url": "https://en.wikisource.org/wiki/Bhagavad-Gita_(Besant_4th)",
+  "scan_url": "https://commons.wikimedia.org/wiki/File:Bhagavad_Gita_-_Annie_Besant_4th_edition.djvu",
+  "scan_sha1": "2cee7a3dc767a8c6ad944c22f0151ff5cad42df2",
+  "retrieved": "2026-12-06",
+  "source_sha256": "069924369a3f5dd1a379ae9e03b94a9e1e5452806de064279e7c7628af4be7dc",
+  "source_sha256_of": "every page's wikitext below, joined in page order",
+  "scan_check": "2026-12-06: every verse's letters aligned with two OCRs of each scan page (Tesseract and Google, through ocr.wmcloud.org) and, for the Sanskrit, an independent digital text. A letter counted as checked when it sat in a run of 3 or more that some source matched. The 84 runs no source matched, in 78 verses, were each looked up in the OCR text and the page markup, and 6 pages on the scan image: 4 are the misprint corrections listed below; the rest are letters both OCRs misread on worn type, the press's spellings (the ddhya ligature in 11.34) or an invisible joiner (U+200C, 13.22 and 18.15), and 1 was Wikisource's typo, fixed as typos_fixed lists.",
+  "misprints_corrected": [
+    {
+      "printed": "Drishtadyumna",
+      "corrected": "Dhrishtadyumna"
+    },
+    {
+      "printed": "त्यक्त्वोत्तिष्ट",
+      "corrected": "त्यक्त्वोत्तिष्ठ"
+    },
+    {
+      "printed": "व्ययसायात्मिका",
+      "corrected": "व्यवसायात्मिका"
+    },
+    {
+      "printed": "रागद्वेषवियुक्तैस्तुं",
+      "corrected": "रागद्वेषवियुक्तैस्तु"
+    },
+    {
+      "printed": "प्रसिध्येदकर्मणः",
+      "corrected": "प्रसिद्ध्येदकर्मणः"
+    },
+    {
+      "printed": "he",
+      "corrected": "the"
+    },
+    {
+      "printed": "बुध्वा",
+      "corrected": "बुद्ध्वा"
+    },
+    {
+      "printed": "स्वामधिष्टाय",
+      "corrected": "स्वामधिष्ठाय"
+    },
+    {
+      "printed": "रुध्वा",
+      "corrected": "रुद्ध्वा"
+    },
+    {
+      "printed": "Yoga",
+      "corrected": "Yoga,"
+    },
+    {
+      "printed": "पश्यन्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्श्वसन्स्वपन्",
+      "corrected": "पश्यन्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपन्श्वसन्"
+    },
+    {
+      "printed": "चेलाजिनकुशोत्तरम्",
+      "corrected": "चैलाजिनकुशोत्तरम्"
+    },
+    {
+      "printed": "This yoga",
+      "corrected": "Arjuna said: This yoga"
+    },
+    {
+      "printed": "re",
+      "corrected": "refuge"
+    },
+    {
+      "printed": "",
+      "corrected": "The Blessed Lord said:"
+    },
+    {
+      "printed": "मानपमानयोः",
+      "corrected": "मानापमानयोः"
+    },
+    {
+      "printed": "तथाऽऽमा",
+      "corrected": "तथाऽऽत्मा"
+    },
+    {
+      "printed": "Bharata",
+      "corrected": "Bhârata"
+    },
+    {
+      "printed": "Bharata",
+      "corrected": "Bhârata"
+    },
+    {
+      "printed": "unwisdom",
+      "corrected": "unwisdom."
+    },
+    {
+      "printed": "vilest",
+      "corrected": "vilest qualities."
+    },
+    {
+      "printed": "retreats",
+      "corrected": "retreats."
+    },
+    {
+      "printed": "senses",
+      "corrected": "senses."
+    },
+    {
+      "printed": "नियस्य",
+      "corrected": "नियम्य"
+    },
+    {
+      "printed": "स्मूतिर्लब्धा",
+      "corrected": "स्मृतिर्लब्धा"
+    },
+    {
+      "printed": "संन्यासयोगो",
+      "corrected": "मोक्षसंन्यासयोगो"
+    }
+  ],
+  "english_numbers_mistyped_on_wikisource": [
+    {
+      "verse": "17.19",
+      "typed": "(20)"
+    },
+    {
+      "verse": "18.14",
+      "typed": "(15)"
+    }
+  ],
+  "typos_fixed": [
+    {
+      "verse": "15.8",
+      "typed": "गृहित्वैतानि",
+      "printed": "गृहीत्वैतानि"
+    }
+  ],
+  "pages": {
+    "11": {
+      "revid": 9460956,
+      "quality": "Validated"
+    },
+    "12": {
+      "revid": 15365499,
+      "quality": "Validated"
+    },
+    "13": {
+      "revid": 9461240,
+      "quality": "Validated"
+    },
+    "14": {
+      "revid": 9461252,
+      "quality": "Validated"
+    },
+    "15": {
+      "revid": 9461267,
+      "quality": "Validated"
+    },
+    "16": {
+      "revid": 9461310,
+      "quality": "Validated"
+    },
+    "17": {
+      "revid": 9461325,
+      "quality": "Validated"
+    },
+    "18": {
+      "revid": 9461333,
+      "quality": "Validated"
+    },
+    "19": {
+      "revid": 9461359,
+      "quality": "Validated"
+    },
+    "20": {
+      "revid": 9463890,
+      "quality": "Validated"
+    },
+    "21": {
+      "revid": 9464770,
+      "quality": "Validated"
+    },
+    "22": {
+      "revid": 9464805,
+      "quality": "Validated"
+    },
+    "23": {
+      "revid": 16058924,
+      "quality": "Validated"
+    },
+    "24": {
+      "revid": 9209707,
+      "quality": "Proofread"
+    },
+    "25": {
+      "revid": 9209711,
+      "quality": "Proofread"
+    },
+    "26": {
+      "revid": 9209713,
+      "quality": "Proofread"
+    },
+    "27": {
+      "revid": 9209714,
+      "quality": "Proofread"
+    },
+    "28": {
+      "revid": 9209720,
+      "quality": "Proofread"
+    },
+    "29": {
+      "revid": 9209780,
+      "quality": "Proofread"
+    },
+    "30": {
+      "revid": 9209781,
+      "quality": "Proofread"
+    },
+    "31": {
+      "revid": 9209782,
+      "quality": "Proofread"
+    },
+    "32": {
+      "revid": 9209756,
+      "quality": "Proofread"
+    },
+    "33": {
+      "revid": 9209759,
+      "quality": "Proofread"
+    },
+    "34": {
+      "revid": 9209772,
+      "quality": "Proofread"
+    },
+    "35": {
+      "revid": 9209778,
+      "quality": "Proofread"
+    },
+    "36": {
+      "revid": 9209779,
+      "quality": "Proofread"
+    },
+    "37": {
+      "revid": 9209790,
+      "quality": "Proofread"
+    },
+    "38": {
+      "revid": 9209813,
+      "quality": "Proofread"
+    },
+    "39": {
+      "revid": 9209818,
+      "quality": "Proofread"
+    },
+    "40": {
+      "revid": 9209823,
+      "quality": "Proofread"
+    },
+    "41": {
+      "revid": 9209834,
+      "quality": "Proofread"
+    },
+    "42": {
+      "revid": 11728396,
+      "quality": "Proofread"
+    },
+    "43": {
+      "revid": 9209860,
+      "quality": "Proofread"
+    },
+    "44": {
+      "revid": 9210621,
+      "quality": "Proofread"
+    },
+    "45": {
+      "revid": 9210635,
+      "quality": "Proofread"
+    },
+    "46": {
+      "revid": 9210642,
+      "quality": "Proofread"
+    },
+    "47": {
+      "revid": 9210660,
+      "quality": "Proofread"
+    },
+    "48": {
+      "revid": 9210665,
+      "quality": "Proofread"
+    },
+    "49": {
+      "revid": 9210668,
+      "quality": "Proofread"
+    },
+    "50": {
+      "revid": 9210671,
+      "quality": "Proofread"
+    },
+    "51": {
+      "revid": 9210679,
+      "quality": "Proofread"
+    },
+    "52": {
+      "revid": 9210682,
+      "quality": "Proofread"
+    },
+    "53": {
+      "revid": 9210686,
+      "quality": "Proofread"
+    },
+    "54": {
+      "revid": 9210689,
+      "quality": "Proofread"
+    },
+    "55": {
+      "revid": 9210703,
+      "quality": "Proofread"
+    },
+    "56": {
+      "revid": 9210712,
+      "quality": "Proofread"
+    },
+    "57": {
+      "revid": 9210717,
+      "quality": "Proofread"
+    },
+    "58": {
+      "revid": 9210721,
+      "quality": "Proofread"
+    },
+    "59": {
+      "revid": 9210750,
+      "quality": "Proofread"
+    },
+    "60": {
+      "revid": 9210812,
+      "quality": "Proofread"
+    },
+    "61": {
+      "revid": 11734713,
+      "quality": "Proofread"
+    },
+    "62": {
+      "revid": 9210825,
+      "quality": "Proofread"
+    },
+    "63": {
+      "revid": 9210830,
+      "quality": "Proofread"
+    },
+    "64": {
+      "revid": 9210835,
+      "quality": "Proofread"
+    },
+    "65": {
+      "revid": 9210844,
+      "quality": "Proofread"
+    },
+    "66": {
+      "revid": 9210848,
+      "quality": "Proofread"
+    },
+    "67": {
+      "revid": 9210851,
+      "quality": "Proofread"
+    },
+    "68": {
+      "revid": 9212010,
+      "quality": "Proofread"
+    },
+    "69": {
+      "revid": 9212023,
+      "quality": "Proofread"
+    },
+    "70": {
+      "revid": 9212037,
+      "quality": "Proofread"
+    },
+    "71": {
+      "revid": 9212057,
+      "quality": "Proofread"
+    },
+    "72": {
+      "revid": 9212060,
+      "quality": "Proofread"
+    },
+    "73": {
+      "revid": 9212063,
+      "quality": "Proofread"
+    },
+    "74": {
+      "revid": 9212066,
+      "quality": "Proofread"
+    },
+    "75": {
+      "revid": 9212069,
+      "quality": "Proofread"
+    },
+    "76": {
+      "revid": 9212073,
+      "quality": "Proofread"
+    },
+    "77": {
+      "revid": 9212075,
+      "quality": "Proofread"
+    },
+    "78": {
+      "revid": 9212079,
+      "quality": "Proofread"
+    },
+    "79": {
+      "revid": 9212083,
+      "quality": "Proofread"
+    },
+    "80": {
+      "revid": 9212085,
+      "quality": "Proofread"
+    },
+    "81": {
+      "revid": 9212207,
+      "quality": "Proofread"
+    },
+    "82": {
+      "revid": 9212228,
+      "quality": "Proofread"
+    },
+    "83": {
+      "revid": 9212232,
+      "quality": "Proofread"
+    },
+    "84": {
+      "revid": 9212236,
+      "quality": "Proofread"
+    },
+    "85": {
+      "revid": 9212240,
+      "quality": "Proofread"
+    },
+    "86": {
+      "revid": 9233038,
+      "quality": "Proofread"
+    },
+    "87": {
+      "revid": 9233050,
+      "quality": "Proofread"
+    },
+    "88": {
+      "revid": 9239873,
+      "quality": "Proofread"
+    },
+    "89": {
+      "revid": 9233107,
+      "quality": "Proofread"
+    },
+    "90": {
+      "revid": 9233118,
+      "quality": "Proofread"
+    },
+    "91": {
+      "revid": 9233173,
+      "quality": "Proofread"
+    },
+    "92": {
+      "revid": 9233176,
+      "quality": "Proofread"
+    },
+    "93": {
+      "revid": 9233180,
+      "quality": "Proofread"
+    },
+    "94": {
+      "revid": 9233199,
+      "quality": "Proofread"
+    },
+    "95": {
+      "revid": 9233252,
+      "quality": "Proofread"
+    },
+    "96": {
+      "revid": 9233253,
+      "quality": "Proofread"
+    },
+    "97": {
+      "revid": 9239889,
+      "quality": "Proofread"
+    },
+    "98": {
+      "revid": 9239907,
+      "quality": "Proofread"
+    },
+    "99": {
+      "revid": 9252161,
+      "quality": "Proofread"
+    },
+    "100": {
+      "revid": 9252170,
+      "quality": "Proofread"
+    },
+    "101": {
+      "revid": 9438885,
+      "quality": "Proofread"
+    },
+    "102": {
+      "revid": 9438989,
+      "quality": "Proofread"
+    },
+    "103": {
+      "revid": 9439146,
+      "quality": "Proofread"
+    },
+    "104": {
+      "revid": 9439186,
+      "quality": "Proofread"
+    },
+    "105": {
+      "revid": 9441721,
+      "quality": "Proofread"
+    },
+    "106": {
+      "revid": 9441739,
+      "quality": "Proofread"
+    },
+    "107": {
+      "revid": 9441761,
+      "quality": "Proofread"
+    },
+    "108": {
+      "revid": 9444737,
+      "quality": "Proofread"
+    },
+    "109": {
+      "revid": 9444821,
+      "quality": "Proofread"
+    },
+    "110": {
+      "revid": 9444839,
+      "quality": "Proofread"
+    },
+    "111": {
+      "revid": 9444846,
+      "quality": "Proofread"
+    },
+    "112": {
+      "revid": 9444863,
+      "quality": "Proofread"
+    },
+    "113": {
+      "revid": 9445731,
+      "quality": "Proofread"
+    },
+    "114": {
+      "revid": 9445738,
+      "quality": "Proofread"
+    },
+    "115": {
+      "revid": 9445752,
+      "quality": "Proofread"
+    },
+    "116": {
+      "revid": 9445758,
+      "quality": "Proofread"
+    },
+    "117": {
+      "revid": 9445801,
+      "quality": "Proofread"
+    },
+    "118": {
+      "revid": 9447426,
+      "quality": "Proofread"
+    },
+    "119": {
+      "revid": 9447465,
+      "quality": "Proofread"
+    },
+    "120": {
+      "revid": 9447576,
+      "quality": "Proofread"
+    },
+    "121": {
+      "revid": 9447608,
+      "quality": "Proofread"
+    },
+    "122": {
+      "revid": 11734709,
+      "quality": "Proofread"
+    },
+    "123": {
+      "revid": 9475749,
+      "quality": "Proofread"
+    },
+    "124": {
+      "revid": 9514444,
+      "quality": "Proofread"
+    },
+    "125": {
+      "revid": 9514452,
+      "quality": "Proofread"
+    },
+    "126": {
+      "revid": 9514458,
+      "quality": "Proofread"
+    },
+    "127": {
+      "revid": 9514480,
+      "quality": "Proofread"
+    },
+    "128": {
+      "revid": 9514488,
+      "quality": "Proofread"
+    },
+    "129": {
+      "revid": 9514496,
+      "quality": "Proofread"
+    },
+    "130": {
+      "revid": 9514499,
+      "quality": "Proofread"
+    },
+    "131": {
+      "revid": 9514507,
+      "quality": "Proofread"
+    },
+    "132": {
+      "revid": 9514528,
+      "quality": "Proofread"
+    },
+    "133": {
+      "revid": 9514530,
+      "quality": "Proofread"
+    },
+    "134": {
+      "revid": 11734710,
+      "quality": "Proofread"
+    },
+    "135": {
+      "revid": 9514544,
+      "quality": "Proofread"
+    },
+    "136": {
+      "revid": 9538019,
+      "quality": "Proofread"
+    },
+    "137": {
+      "revid": 9538767,
+      "quality": "Proofread"
+    },
+    "138": {
+      "revid": 9538769,
+      "quality": "Proofread"
+    },
+    "139": {
+      "revid": 9538772,
+      "quality": "Proofread"
+    },
+    "140": {
+      "revid": 9539377,
+      "quality": "Proofread"
+    },
+    "141": {
+      "revid": 9540423,
+      "quality": "Proofread"
+    },
+    "142": {
+      "revid": 11728433,
+      "quality": "Proofread"
+    },
+    "143": {
+      "revid": 9541851,
+      "quality": "Proofread"
+    },
+    "144": {
+      "revid": 9541886,
+      "quality": "Proofread"
+    },
+    "145": {
+      "revid": 9814602,
+      "quality": "Proofread"
+    },
+    "146": {
+      "revid": 9814607,
+      "quality": "Proofread"
+    },
+    "147": {
+      "revid": 9814617,
+      "quality": "Proofread"
+    },
+    "148": {
+      "revid": 9814626,
+      "quality": "Proofread"
+    },
+    "149": {
+      "revid": 9814635,
+      "quality": "Proofread"
+    },
+    "150": {
+      "revid": 9814638,
+      "quality": "Proofread"
+    },
+    "151": {
+      "revid": 9814798,
+      "quality": "Proofread"
+    },
+    "152": {
+      "revid": 9814841,
+      "quality": "Proofread"
+    },
+    "153": {
+      "revid": 9814849,
+      "quality": "Proofread"
+    },
+    "154": {
+      "revid": 9814873,
+      "quality": "Proofread"
+    },
+    "155": {
+      "revid": 9814878,
+      "quality": "Proofread"
+    },
+    "156": {
+      "revid": 9814889,
+      "quality": "Proofread"
+    },
+    "157": {
+      "revid": 9814891,
+      "quality": "Proofread"
+    },
+    "158": {
+      "revid": 9814908,
+      "quality": "Proofread"
+    },
+    "159": {
+      "revid": 9814927,
+      "quality": "Proofread"
+    },
+    "160": {
+      "revid": 9814976,
+      "quality": "Proofread"
+    },
+    "161": {
+      "revid": 9814997,
+      "quality": "Proofread"
+    },
+    "162": {
+      "revid": 9815002,
+      "quality": "Validated"
+    },
+    "163": {
+      "revid": 9818656,
+      "quality": "Proofread"
+    },
+    "164": {
+      "revid": 9818672,
+      "quality": "Proofread"
+    },
+    "165": {
+      "revid": 9818676,
+      "quality": "Proofread"
+    },
+    "166": {
+      "revid": 9818679,
+      "quality": "Proofread"
+    },
+    "167": {
+      "revid": 11728447,
+      "quality": "Proofread"
+    },
+    "168": {
+      "revid": 11728453,
+      "quality": "Proofread"
+    },
+    "169": {
+      "revid": 9820326,
+      "quality": "Proofread"
+    },
+    "170": {
+      "revid": 9820361,
+      "quality": "Proofread"
+    },
+    "171": {
+      "revid": 9820465,
+      "quality": "Proofread"
+    },
+    "172": {
+      "revid": 9824341,
+      "quality": "Proofread"
+    },
+    "173": {
+      "revid": 9822153,
+      "quality": "Proofread"
+    },
+    "174": {
+      "revid": 9822180,
+      "quality": "Proofread"
+    },
+    "175": {
+      "revid": 9822215,
+      "quality": "Proofread"
+    },
+    "176": {
+      "revid": 11728463,
+      "quality": "Proofread"
+    },
+    "177": {
+      "revid": 11728466,
+      "quality": "Proofread"
+    },
+    "178": {
+      "revid": 11728467,
+      "quality": "Proofread"
+    },
+    "179": {
+      "revid": 11728469,
+      "quality": "Proofread"
+    },
+    "180": {
+      "revid": 9822587,
+      "quality": "Proofread"
+    },
+    "181": {
+      "revid": 9822596,
+      "quality": "Proofread"
+    },
+    "182": {
+      "revid": 9822597,
+      "quality": "Proofread"
+    },
+    "183": {
+      "revid": 11728471,
+      "quality": "Proofread"
+    },
+    "184": {
+      "revid": 11728482,
+      "quality": "Proofread"
+    },
+    "185": {
+      "revid": 11728487,
+      "quality": "Proofread"
+    },
+    "186": {
+      "revid": 9822611,
+      "quality": "Proofread"
+    },
+    "187": {
+      "revid": 9822614,
+      "quality": "Proofread"
+    },
+    "188": {
+      "revid": 9824423,
+      "quality": "Proofread"
+    },
+    "189": {
+      "revid": 9824453,
+      "quality": "Proofread"
+    },
+    "190": {
+      "revid": 9825486,
+      "quality": "Proofread"
+    },
+    "191": {
+      "revid": 9893624,
+      "quality": "Proofread"
+    },
+    "192": {
+      "revid": 9894962,
+      "quality": "Proofread"
+    },
+    "193": {
+      "revid": 9895000,
+      "quality": "Proofread"
+    },
+    "194": {
+      "revid": 9895117,
+      "quality": "Proofread"
+    },
+    "195": {
+      "revid": 9953772,
+      "quality": "Proofread"
+    },
+    "196": {
+      "revid": 9953933,
+      "quality": "Proofread"
+    },
+    "197": {
+      "revid": 13057610,
+      "quality": "Proofread"
+    },
+    "198": {
+      "revid": 13057611,
+      "quality": "Proofread"
+    },
+    "199": {
+      "revid": 13057614,
+      "quality": "Proofread"
+    },
+    "200": {
+      "revid": 13057616,
+      "quality": "Proofread"
+    },
+    "201": {
+      "revid": 13057618,
+      "quality": "Proofread"
+    },
+    "202": {
+      "revid": 13057619,
+      "quality": "Proofread"
+    },
+    "203": {
+      "revid": 13057620,
+      "quality": "Proofread"
+    },
+    "204": {
+      "revid": 13057623,
+      "quality": "Proofread"
+    },
+    "205": {
+      "revid": 13057624,
+      "quality": "Proofread"
+    },
+    "206": {
+      "revid": 13057627,
+      "quality": "Proofread"
+    },
+    "207": {
+      "revid": 13057628,
+      "quality": "Proofread"
+    },
+    "208": {
+      "revid": 10181248,
+      "quality": "Proofread"
+    },
+    "209": {
+      "revid": 10394748,
+      "quality": "Proofread"
+    },
+    "210": {
+      "revid": 10394768,
+      "quality": "Proofread"
+    },
+    "211": {
+      "revid": 10394786,
+      "quality": "Proofread"
+    },
+    "212": {
+      "revid": 10394787,
+      "quality": "Proofread"
+    },
+    "213": {
+      "revid": 10394791,
+      "quality": "Proofread"
+    },
+    "214": {
+      "revid": 10394879,
+      "quality": "Proofread"
+    },
+    "215": {
+      "revid": 10396887,
+      "quality": "Proofread"
+    },
+    "216": {
+      "revid": 10396982,
+      "quality": "Proofread"
+    },
+    "217": {
+      "revid": 10397215,
+      "quality": "Proofread"
+    },
+    "218": {
+      "revid": 10397914,
+      "quality": "Proofread"
+    },
+    "219": {
+      "revid": 11728498,
+      "quality": "Proofread"
+    },
+    "220": {
+      "revid": 10398225,
+      "quality": "Proofread"
+    },
+    "221": {
+      "revid": 10398239,
+      "quality": "Proofread"
+    },
+    "222": {
+      "revid": 10399802,
+      "quality": "Proofread"
+    },
+    "223": {
+      "revid": 10482233,
+      "quality": "Proofread"
+    },
+    "224": {
+      "revid": 10482247,
+      "quality": "Proofread"
+    },
+    "225": {
+      "revid": 10482306,
+      "quality": "Proofread"
+    },
+    "226": {
+      "revid": 11725750,
+      "quality": "Proofread"
+    },
+    "227": {
+      "revid": 11725752,
+      "quality": "Proofread"
+    },
+    "228": {
+      "revid": 11725757,
+      "quality": "Proofread"
+    },
+    "229": {
+      "revid": 11725759,
+      "quality": "Proofread"
+    },
+    "230": {
+      "revid": 11725773,
+      "quality": "Proofread"
+    },
+    "231": {
+      "revid": 11725777,
+      "quality": "Proofread"
+    },
+    "232": {
+      "revid": 11725779,
+      "quality": "Proofread"
+    },
+    "233": {
+      "revid": 11725783,
+      "quality": "Proofread"
+    },
+    "234": {
+      "revid": 11725785,
+      "quality": "Proofread"
+    },
+    "235": {
+      "revid": 11725808,
+      "quality": "Proofread"
+    },
+    "236": {
+      "revid": 11725816,
+      "quality": "Proofread"
+    },
+    "237": {
+      "revid": 11725847,
+      "quality": "Proofread"
+    },
+    "238": {
+      "revid": 11725849,
+      "quality": "Proofread"
+    },
+    "239": {
+      "revid": 11725857,
+      "quality": "Proofread"
+    },
+    "240": {
+      "revid": 11725871,
+      "quality": "Proofread"
+    },
+    "241": {
+      "revid": 11725882,
+      "quality": "Proofread"
+    },
+    "242": {
+      "revid": 11725887,
+      "quality": "Proofread"
+    },
+    "243": {
+      "revid": 11725890,
+      "quality": "Proofread"
+    },
+    "244": {
+      "revid": 11725897,
+      "quality": "Proofread"
+    },
+    "245": {
+      "revid": 11725899,
+      "quality": "Proofread"
+    },
+    "246": {
+      "revid": 11725928,
+      "quality": "Proofread"
+    },
+    "247": {
+      "revid": 11725930,
+      "quality": "Validated"
+    },
+    "248": {
+      "revid": 11725933,
+      "quality": "Proofread"
+    },
+    "249": {
+      "revid": 11725936,
+      "quality": "Proofread"
+    },
+    "250": {
+      "revid": 11725937,
+      "quality": "Proofread"
+    },
+    "251": {
+      "revid": 11725940,
+      "quality": "Proofread"
+    },
+    "252": {
+      "revid": 11725962,
+      "quality": "Proofread"
+    },
+    "253": {
+      "revid": 11726137,
+      "quality": "Proofread"
+    },
+    "254": {
+      "revid": 11726176,
+      "quality": "Proofread"
+    },
+    "255": {
+      "revid": 11726210,
+      "quality": "Proofread"
+    },
+    "256": {
+      "revid": 11726246,
+      "quality": "Proofread"
+    },
+    "257": {
+      "revid": 11726267,
+      "quality": "Proofread"
+    },
+    "258": {
+      "revid": 11726321,
+      "quality": "Proofread"
+    },
+    "259": {
+      "revid": 11727928,
+      "quality": "Proofread"
+    },
+    "260": {
+      "revid": 11727946,
+      "quality": "Proofread"
+    },
+    "261": {
+      "revid": 11727970,
+      "quality": "Proofread"
+    },
+    "262": {
+      "revid": 11727995,
+      "quality": "Proofread"
+    },
+    "263": {
+      "revid": 11728029,
+      "quality": "Proofread"
+    },
+    "264": {
+      "revid": 11728046,
+      "quality": "Proofread"
+    },
+    "265": {
+      "revid": 11728089,
+      "quality": "Proofread"
+    },
+    "266": {
+      "revid": 11728143,
+      "quality": "Proofread"
+    },
+    "267": {
+      "revid": 11728183,
+      "quality": "Proofread"
+    },
+    "268": {
+      "revid": 11728203,
+      "quality": "Proofread"
+    },
+    "269": {
+      "revid": 11728219,
+      "quality": "Proofread"
+    },
+    "270": {
+      "revid": 11728264,
+      "quality": "Proofread"
+    },
+    "271": {
+      "revid": 11728305,
+      "quality": "Proofread"
+    },
+    "272": {
+      "revid": 11728331,
+      "quality": "Proofread"
+    },
+    "273": {
+      "revid": 11728357,
+      "quality": "Proofread"
+    },
+    "274": {
+      "revid": 11728390,
+      "quality": "Proofread"
+    }
+  }
+}
